@@ -181,7 +181,7 @@ Verified certification links have not been published. Credentials will be added 
 
 [![Jay's GitHub stats](https://github-stats-extended.vercel.app/api?username=Corados&show_icons=true&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=6366F1&text_color=C9D1D9&ring_color=7C3AED)](https://github.com/Corados)
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=Corados&theme=transparent&hide_border=true&background=0D1117&ring=7C3AED&fire=8B5CF6&currStreakLabel=A78BFA&sideLabels=C9D1D9&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF)](https://git.io/streak-stats)
+[![GitHub Streak](https://streak-stats.demolab.com?user=Corados&theme=transparent&hide_border=true&background=0D1117&ring=7C3AED&fire=8B5CF6&currStreakLabel=A78BFA&sideLabels=C9D1D9&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF&v=20260819)](https://git.io/streak-stats)
 
 [![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=Corados&layout=compact&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9)](https://github.com/Corados?tab=repositories)
 
