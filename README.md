@@ -221,6 +221,10 @@ Verified certification links have not been published. Credentials will be added 
 
 ---
 
+## AI Coding Activity
+
+[![Tokscale AI coding activity](https://tokscale.ai/api/embed/Corados/svg?template=classic&theme=dark&color=blue&graph=1)](https://tokscale.ai/u/Corados)
+
 ## Current Focus
 
 ```yaml
