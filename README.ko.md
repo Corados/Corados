@@ -10,7 +10,7 @@
 ![대한민국 서울](https://img.shields.io/badge/Seoul%2C_South_Korea-111827?style=flat-square&logo=googlemaps&logoColor=7CCA71)
 
 [![사진 포트폴리오](https://img.shields.io/badge/Portfolio-Photography-2F6B37?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/sj_record_/?igsh=MWVlMDhkdXVuazYwZg%3D%3D&utm_source=qr)
-![LinkedIn 비공개](https://img.shields.io/badge/LinkedIn-Not_Publicly_Linked-111827?style=for-the-badge&logo=linkedin&logoColor=0A66C2)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-28603E?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/seungjae-lee-727857295/)
 [![이메일 보내기](https://img.shields.io/badge/Email-Let's_Talk-28603E?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sjlkee0305@sjaylee.dev)
 [![GitHub](https://img.shields.io/badge/GitHub-Corados-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Corados)
 
@@ -241,7 +241,7 @@ Tailor는 온라인에서 옷을 살 때 어떤 사이즈를 주문할지 고민
 <div align="center">
 
 [![이메일](https://img.shields.io/badge/Email-sjlkee0305%40sjaylee.dev-2F6B37?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sjlkee0305@sjaylee.dev)
-![LinkedIn 비공개](https://img.shields.io/badge/LinkedIn-Not_Publicly_Linked-111827?style=for-the-badge&logo=linkedin&logoColor=0A66C2)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-28603E?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/seungjae-lee-727857295/)
 [![GitHub](https://img.shields.io/badge/GitHub-Corados-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Corados)
 [![사진 포트폴리오](https://img.shields.io/badge/Portfolio-sj__record__-28603E?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/sj_record_/?igsh=MWVlMDhkdXVuazYwZg%3D%3D&utm_source=qr)
 
