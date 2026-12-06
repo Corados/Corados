@@ -9,7 +9,7 @@
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Photography-7C3AED?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/sj_record_/?igsh=MWVlMDhkdXVuazYwZg%3D%3D&utm_source=qr)
 ![LinkedIn](https://img.shields.io/badge/LinkedIn-Not_Publicly_Linked-111827?style=for-the-badge&logo=linkedin&logoColor=0A66C2)
-[![Email](https://img.shields.io/badge/Email-Let's_Talk-4F46E5?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sjlkee0335@gmail.com)
+[![Email](https://img.shields.io/badge/Email-Let's_Talk-4F46E5?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sjlkee0305@sjaylee.dev)
 [![GitHub](https://img.shields.io/badge/GitHub-Corados-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Corados)
 
 ![Profile views](https://komarev.com/ghpvc/?username=Corados&label=PROFILE+VIEWS&color=7C3AED&style=flat-square)
@@ -253,7 +253,7 @@ open_to:
 
 <div align="center">
 
-[![Gmail](https://img.shields.io/badge/Gmail-sjlkee0335%40gmail.com-7C3AED?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sjlkee0335@gmail.com)
+[![Gmail](https://img.shields.io/badge/Email-sjlkee0305%40sjaylee.dev-7C3AED?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sjlkee0305@sjaylee.dev)
 ![LinkedIn](https://img.shields.io/badge/LinkedIn-Not_Publicly_Linked-111827?style=for-the-badge&logo=linkedin&logoColor=0A66C2)
 [![GitHub](https://img.shields.io/badge/GitHub-Corados-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Corados)
 [![Portfolio](https://img.shields.io/badge/Portfolio-sj__record__-4F46E5?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/sj_record_/?igsh=MWVlMDhkdXVuazYwZg%3D%3D&utm_source=qr)
