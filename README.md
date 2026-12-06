@@ -35,6 +35,7 @@ I like owning the full path from product idea to reliable implementation: defini
 - Full-stack projects with meaningful user experiences
 - AI/ML learning and applied product work
 - Open-source contributions with clear real-world value
+- Coffee chats about software, AI, photography, or whatever you're building
 
 ## <a name="tech-stack"></a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/headings/tech-stack-dark.png"><img src="assets/readme/headings/tech-stack-light.png" alt="Tech Stack" width="160"></picture>
 
@@ -171,6 +172,8 @@ open_to:
 ## <a name="connect"></a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/headings/connect-dark.png"><img src="assets/readme/headings/connect-light.png" alt="Connect" width="116"></picture>
 
 <div align="center">
+
+☕ **Coffee chats are always welcome.** Send me an email and let's talk.
 
 [![Gmail](https://img.shields.io/badge/Email-sjlkee0305%40sjaylee.dev-2F6B37?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sjlkee0305@sjaylee.dev)
 [![LinkedIn profile](https://img.shields.io/badge/LinkedIn-Profile-28603E?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/seungjae-lee-727857295/)
