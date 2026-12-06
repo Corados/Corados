@@ -20,33 +20,45 @@ jobs:
         uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3.5.0
         with:
           github_user_name: ${{ github.repository_owner }}
-          outputs: 'dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=#7CCA71'
+          outputs: 'dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=#7CCA71&color_dots=#161b22,#B9333D,#D23F49,#EC5158,#FF6965'
 
-      - name: Recolor purple accents in the Discord trophies
+      - name: Draw red pixel apples on contribution days
         run: |
-          trophy_svg=$(mktemp)
-          curl --fail --silent --show-error --retry 2 --max-time 30 --max-filesize 300000 \
-            'https://trophy.ryglcloud.net/?username=Corados&theme=discord&no-frame=true&no-bg=true&margin-w=8&column=6' \
-            --output "$trophy_svg"
-          python3 - "$trophy_svg" <<'PY'
+          python3 - <<'PY'
           from pathlib import Path
-          import re
-          import sys
           from xml.etree import ElementTree
 
-          svg = Path(sys.argv[1]).read_text(encoding='utf-8')
-          root = ElementTree.fromstring(svg)
-          namespace = '{http://www.w3.org/2000/svg}'
-          allowed = {'svg', 'g', 'rect', 'defs', 'linearGradient', 'stop', 'path', 'circle', 'text', 'style'}
-          if root.tag != namespace + 'svg' or not root.findall('.//' + namespace + 'text'):
-              raise SystemExit('The trophy service did not return a trophy SVG.')
-          if any(not node.tag.startswith(namespace) or node.tag[len(namespace):] not in allowed
-                 for node in root.iter()):
-              raise SystemExit('Unexpected elements in the trophy SVG.')
+          path = Path('dist/github-contribution-grid-snake-dark.svg')
+          namespace = 'http://www.w3.org/2000/svg'
+          svg = f'{{{namespace}}}'
+          ElementTree.register_namespace('', namespace)
+          root = ElementTree.parse(path).getroot()
+          style = root.find(svg + 'style')
+          if root.tag != svg + 'svg' or style is None or not style.text:
+              raise SystemExit('Invalid contribution snake SVG.')
 
-          palette = {'#5865f2': '#3F8053', '#7289da': '#468652'}
-          result = re.sub(r'(?i)#(?:5865f2|7289da)\b', lambda match: palette[match[0].lower()], svg)
-          Path('dist/github-profile-trophies.svg').write_text(result, encoding='utf-8')
+          defs = ElementTree.SubElement(root, svg + 'defs')
+          ElementTree.SubElement(defs, svg + 'path', {
+              'id': 'contribution-apple',
+              'fill-rule': 'evenodd',
+              'd': ('M7 0h3v1H9v1H8v1H7V2H6V1h1Z '
+                    'M2 3h3v1h2V3h3v1h1v2h1v3h-1v2H9v1H7v-1H5v1H3v-1H1V9H0V6h1V4h1Z '
+                    'M2 5h1v2H2Z'),
+          })
+          style.text += '.c.apple{stroke:none}'
+          # Keep the generated fill animation so the apples disappear at the original bite times.
+          for index, cell in reversed(list(enumerate(root))):
+              classes = cell.get('class', '').split()
+              if cell.tag == svg + 'rect' and len(classes) == 2 and classes[0] == 'c':
+                  cell.set('class', 'c')
+                  root.insert(index + 1, ElementTree.Element(svg + 'use', {
+                      'href': '#contribution-apple',
+                      'class': ' '.join(classes) + ' apple',
+                      'x': cell.attrib['x'],
+                      'y': cell.attrib['y'],
+                  }))
+
+          ElementTree.ElementTree(root).write(path, encoding='utf-8')
           PY
 
       - name: Publish graphics to output
