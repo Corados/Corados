@@ -2,6 +2,13 @@
 
 <img src="assets/readme/jay-lee-seoul-terminal.jpg" alt="Jay Lee — Software Engineer, AI Native, Photographer — Seoul, South Korea" width="100%" />
 
+<a href="https://git.io/typing-svg">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=VT323&amp;weight=400&amp;size=27&amp;duration=3200&amp;pause=900&amp;color=7CCA71&amp;center=true&amp;vCenter=true&amp;width=760&amp;lines=Building+thoughtful+software+with+lasting+value;Engineering+full-stack+products+from+idea+to+edge;Building+Tailor+for+online+apparel+shopping" />
+    <img src="https://readme-typing-svg.demolab.com?font=VT323&amp;weight=400&amp;size=27&amp;duration=3200&amp;pause=900&amp;color=2F6B37&amp;center=true&amp;vCenter=true&amp;width=760&amp;lines=Building+thoughtful+software+with+lasting+value;Engineering+full-stack+products+from+idea+to+edge;Building+Tailor+for+online+apparel+shopping" alt="Building thoughtful software with lasting value" />
+  </picture>
+</a>
+
 ![Indiana University Bloomington](https://img.shields.io/badge/Indiana_University_Bloomington-990000?style=flat-square&logo=academia&logoColor=white)
 ![South Korea](https://img.shields.io/badge/Seoul%2C_South_Korea-111827?style=flat-square&logo=googlemaps&logoColor=7CCA71)
 
