@@ -142,32 +142,6 @@ Designing and building the shopping prototype and its fit widget, from the produ
 
 ---
 
-## Certifications
-
-Verified certification links have not been published. Credentials will be added here only when they can be linked to an issuing provider.
-
-| Provider | Public Status |
-|:---:|:---:|
-| ![AWS](https://img.shields.io/badge/AWS-Not_Publicly_Listed-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white) | Not publicly listed |
-| ![Oracle](https://img.shields.io/badge/Oracle-Not_Publicly_Listed-F80000?style=flat-square&logo=oracle&logoColor=white) | Not publicly listed |
-| ![NPTEL](https://img.shields.io/badge/NPTEL-Not_Publicly_Listed-28603E?style=flat-square) | Not publicly listed |
-| ![Cisco](https://img.shields.io/badge/Cisco-Not_Publicly_Listed-1BA0D7?style=flat-square&logo=cisco&logoColor=white) | Not publicly listed |
-
----
-
-## Coding Profiles
-
-<div align="center">
-
-[![LeetCode Practice](https://img.shields.io/badge/LeetCode-Practice_Repository-FFA116?style=for-the-badge&logo=leetcode&logoColor=111827)](https://github.com/Corados/LeetCode)
-![GeeksforGeeks](https://img.shields.io/badge/GeeksforGeeks-Not_Publicly_Linked-111827?style=for-the-badge&logo=geeksforgeeks&logoColor=2F8D46)
-![HackerRank](https://img.shields.io/badge/HackerRank-Not_Publicly_Linked-111827?style=for-the-badge&logo=hackerrank&logoColor=00EA64)
-![CodeChef](https://img.shields.io/badge/CodeChef-Not_Publicly_Linked-111827?style=for-the-badge&logo=codechef&logoColor=8B5E3C)
-
-</div>
-
----
-
 ## GitHub Analytics
 
 <div align="center">
