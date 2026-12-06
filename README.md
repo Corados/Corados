@@ -184,7 +184,7 @@ Verified certification links have not been published. Credentials will be added 
 
 <div align="center">
 
-[![GitHub Trophies](https://trophy.ryglcloud.net/?username=Corados&theme=matrix&no-frame=true&no-bg=true&margin-w=8&column=6)](https://github.com/ryo-ma/github-profile-trophy)
+[![GitHub Trophies](https://raw.githubusercontent.com/Corados/Corados/output/github-profile-trophies.svg?v=1)](https://github.com/ryo-ma/github-profile-trophy)
 
 </div>
 
@@ -204,9 +204,9 @@ Verified certification links have not been published. Credentials will be added 
 
 <div align="center">
 
-[![Contribution Snake](https://raw.githubusercontent.com/Corados/Corados/output/github-contribution-grid-snake-dark.svg)](https://github.com/Corados)
+[![Contribution Snake](https://raw.githubusercontent.com/Corados/Corados/output/github-contribution-grid-snake-dark.svg?v=1)](https://github.com/Corados)
 
-<sub>The animation is generated from the contribution graph when this README is published from the <code>Corados/Corados</code> profile repository.</sub>
+<sub>The animation refreshes daily from the public contribution graph.</sub>
 
 </div>
 
