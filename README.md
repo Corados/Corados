@@ -1,20 +1,25 @@
 <div align="center">
 
-<img src="assets/readme/jay-lee-seoul-hero-v2.jpg" alt="Jay Lee - Software Engineer, Product Builder, Photographer" width="100%" />
+<img src="assets/readme/jay-lee-seoul-hero-green.jpg" alt="Jay Lee — Software Engineer, AI Native, Photographer — Seoul, South Korea" width="100%" />
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&duration=3200&pause=900&color=A78BFA&center=true&vCenter=true&width=760&lines=Building+thoughtful+software+with+lasting+value;Engineering+full-stack+products+from+idea+to+edge;Turning+travel+memories+into+digital+experiences)](https://git.io/typing-svg)
+<a href="https://git.io/typing-svg">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=VT323&amp;weight=400&amp;size=27&amp;duration=3200&amp;pause=900&amp;color=7CCA71&amp;center=true&amp;vCenter=true&amp;width=760&amp;lines=Building+thoughtful+software+with+lasting+value;Engineering+full-stack+products+from+idea+to+edge;Turning+travel+memories+into+digital+experiences" />
+    <img src="https://readme-typing-svg.demolab.com?font=VT323&amp;weight=400&amp;size=27&amp;duration=3200&amp;pause=900&amp;color=2F6B37&amp;center=true&amp;vCenter=true&amp;width=760&amp;lines=Building+thoughtful+software+with+lasting+value;Engineering+full-stack+products+from+idea+to+edge;Turning+travel+memories+into+digital+experiences" alt="Building thoughtful software with lasting value" />
+  </picture>
+</a>
 
 ![Indiana University Bloomington](https://img.shields.io/badge/Indiana_University_Bloomington-990000?style=flat-square&logo=academia&logoColor=white)
-![South Korea](https://img.shields.io/badge/Seoul%2C_South_Korea-111827?style=flat-square&logo=googlemaps&logoColor=A78BFA)
+![South Korea](https://img.shields.io/badge/Seoul%2C_South_Korea-111827?style=flat-square&logo=googlemaps&logoColor=7CCA71)
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Photography-7C3AED?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/sj_record_/?igsh=MWVlMDhkdXVuazYwZg%3D%3D&utm_source=qr)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Photography-2F6B37?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/sj_record_/?igsh=MWVlMDhkdXVuazYwZg%3D%3D&utm_source=qr)
 ![LinkedIn](https://img.shields.io/badge/LinkedIn-Not_Publicly_Linked-111827?style=for-the-badge&logo=linkedin&logoColor=0A66C2)
-[![Email](https://img.shields.io/badge/Email-Let's_Talk-4F46E5?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sjlkee0305@sjaylee.dev)
+[![Email](https://img.shields.io/badge/Email-Let's_Talk-28603E?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sjlkee0305@sjaylee.dev)
 [![GitHub](https://img.shields.io/badge/GitHub-Corados-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Corados)
 
-![Profile views](https://komarev.com/ghpvc/?username=Corados&label=PROFILE+VIEWS&color=7C3AED&style=flat-square)
-[![Followers](https://img.shields.io/github/followers/Corados?label=FOLLOWERS&style=flat-square&color=4F46E5)](https://github.com/Corados?tab=followers)
-[![Stars](https://img.shields.io/github/stars/Corados?affiliations=OWNER&label=STARS&style=flat-square&color=8B5CF6)](https://github.com/Corados?tab=repositories)
+![Profile views](https://komarev.com/ghpvc/?username=Corados&label=PROFILE+VIEWS&color=2F6B37&style=flat-square)
+[![Followers](https://img.shields.io/github/followers/Corados?label=FOLLOWERS&style=flat-square&color=28603E)](https://github.com/Corados?tab=followers)
+[![Stars](https://img.shields.io/github/stars/Corados?affiliations=OWNER&label=STARS&style=flat-square&color=397C47)](https://github.com/Corados?tab=repositories)
 
 </div>
 
@@ -129,8 +134,8 @@ Designing and engineering a full-stack memory-preservation product from concept 
 ![React](https://img.shields.io/badge/React-111827?style=flat-square&logo=react&logoColor=61DAFB)
 ![TypeScript](https://img.shields.io/badge/TypeScript-111827?style=flat-square&logo=typescript&logoColor=3178C6)
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-111827?style=flat-square&logo=cloudflare&logoColor=F38020)
-![Product Engineering](https://img.shields.io/badge/Product_Engineering-4F46E5?style=flat-square)
-![Test Automation](https://img.shields.io/badge/Test_Automation-7C3AED?style=flat-square)
+![Product Engineering](https://img.shields.io/badge/Product_Engineering-28603E?style=flat-square)
+![Test Automation](https://img.shields.io/badge/Test_Automation-2F6B37?style=flat-square)
 
 ---
 
@@ -157,7 +162,7 @@ Verified certification links have not been published. Credentials will be added 
 |:---:|:---:|
 | ![AWS](https://img.shields.io/badge/AWS-Not_Publicly_Listed-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white) | Not publicly listed |
 | ![Oracle](https://img.shields.io/badge/Oracle-Not_Publicly_Listed-F80000?style=flat-square&logo=oracle&logoColor=white) | Not publicly listed |
-| ![NPTEL](https://img.shields.io/badge/NPTEL-Not_Publicly_Listed-4F46E5?style=flat-square) | Not publicly listed |
+| ![NPTEL](https://img.shields.io/badge/NPTEL-Not_Publicly_Listed-28603E?style=flat-square) | Not publicly listed |
 | ![Cisco](https://img.shields.io/badge/Cisco-Not_Publicly_Listed-1BA0D7?style=flat-square&logo=cisco&logoColor=white) | Not publicly listed |
 
 ---
@@ -179,11 +184,11 @@ Verified certification links have not been published. Credentials will be added 
 
 <div align="center">
 
-[![Jay's GitHub stats](https://github-stats-extended.vercel.app/api?username=Corados&show_icons=true&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=6366F1&text_color=C9D1D9&ring_color=7C3AED)](https://github.com/Corados)
+[![Jay's GitHub stats](https://github-stats-extended.vercel.app/api?username=Corados&show_icons=true&hide_border=true&bg_color=0D1117&title_color=7CCA71&icon_color=53AD52&text_color=C9D1D9&ring_color=2F6B37)](https://github.com/Corados)
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=Corados&theme=transparent&hide_border=true&background=0D1117&ring=7C3AED&fire=8B5CF6&currStreakLabel=A78BFA&sideLabels=C9D1D9&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF&v=20260819)](https://git.io/streak-stats)
+[![GitHub Streak](https://streak-stats.demolab.com/?user=Corados&theme=transparent&hide_border=true&background=0D1117&ring=2F6B37&fire=397C47&currStreakLabel=7CCA71&sideLabels=C9D1D9&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF&v=20260819)](https://git.io/streak-stats)
 
-[![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=Corados&layout=compact&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9)](https://github.com/Corados?tab=repositories)
+[![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=Corados&layout=compact&hide_border=true&bg_color=0D1117&title_color=7CCA71&text_color=C9D1D9)](https://github.com/Corados?tab=repositories)
 
 </div>
 
@@ -193,7 +198,7 @@ Verified certification links have not been published. Credentials will be added 
 
 <div align="center">
 
-[![GitHub Trophies](https://trophy.ryglcloud.net/?username=Corados&theme=discord&no-frame=true&no-bg=true&margin-w=8&column=6)](https://github.com/ryo-ma/github-profile-trophy)
+[![GitHub Trophies](https://trophy.ryglcloud.net/?username=Corados&theme=matrix&no-frame=true&no-bg=true&margin-w=8&column=6)](https://github.com/ryo-ma/github-profile-trophy)
 
 </div>
 
@@ -203,7 +208,7 @@ Verified certification links have not been published. Credentials will be added 
 
 <div align="center">
 
-[![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=Corados&bg_color=0D1117&color=A78BFA&line=6366F1&point=FFFFFF&area=true&area_color=7C3AED&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
+[![Contribution Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Corados&bg_color=0D1117&color=7CCA71&line=53AD52&point=FFFFFF&area=true&area_color=2F6B37&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
 
 </div>
 
@@ -253,10 +258,10 @@ open_to:
 
 <div align="center">
 
-[![Gmail](https://img.shields.io/badge/Email-sjlkee0305%40sjaylee.dev-7C3AED?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sjlkee0305@sjaylee.dev)
+[![Gmail](https://img.shields.io/badge/Email-sjlkee0305%40sjaylee.dev-2F6B37?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sjlkee0305@sjaylee.dev)
 ![LinkedIn](https://img.shields.io/badge/LinkedIn-Not_Publicly_Linked-111827?style=for-the-badge&logo=linkedin&logoColor=0A66C2)
 [![GitHub](https://img.shields.io/badge/GitHub-Corados-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Corados)
-[![Portfolio](https://img.shields.io/badge/Portfolio-sj__record__-4F46E5?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/sj_record_/?igsh=MWVlMDhkdXVuazYwZg%3D%3D&utm_source=qr)
+[![Portfolio](https://img.shields.io/badge/Portfolio-sj__record__-28603E?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/sj_record_/?igsh=MWVlMDhkdXVuazYwZg%3D%3D&utm_source=qr)
 
 </div>
 
@@ -266,6 +271,6 @@ open_to:
 
 *Build software with clarity. Preserve what matters. Leave every system better than you found it.*
 
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:4F46E5,100:0F172A&height=120&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:2F6B37,50:28603E,100:101B13&height=120&section=footer)
 
 </div>
