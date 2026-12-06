@@ -1,7 +1,5 @@
 <div align="center">
 
-**English** · [한국어](./README.ko.md)
-
 <img src="assets/readme/jay-lee-seoul-hero-green.jpg" alt="Jay Lee — Software Engineer, AI Native, Photographer — Seoul, South Korea" width="100%" />
 
 <a href="https://git.io/typing-svg">
