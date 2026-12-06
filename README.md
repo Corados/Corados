@@ -1,13 +1,6 @@
 <div align="center">
 
-<img src="assets/readme/jay-lee-seoul-hero-green.jpg" alt="Jay Lee — Software Engineer, AI Native, Photographer — Seoul, South Korea" width="100%" />
-
-<a href="https://git.io/typing-svg">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=VT323&amp;weight=400&amp;size=27&amp;duration=3200&amp;pause=900&amp;color=7CCA71&amp;center=true&amp;vCenter=true&amp;width=760&amp;lines=Building+thoughtful+software+with+lasting+value;Engineering+full-stack+products+from+idea+to+edge;Building+Tailor+for+online+apparel+shopping" />
-    <img src="https://readme-typing-svg.demolab.com?font=VT323&amp;weight=400&amp;size=27&amp;duration=3200&amp;pause=900&amp;color=2F6B37&amp;center=true&amp;vCenter=true&amp;width=760&amp;lines=Building+thoughtful+software+with+lasting+value;Engineering+full-stack+products+from+idea+to+edge;Building+Tailor+for+online+apparel+shopping" alt="Building thoughtful software with lasting value" />
-  </picture>
-</a>
+<img src="assets/readme/jay-lee-seoul-terminal.jpg" alt="Jay Lee — Software Engineer, AI Native, Photographer — Seoul, South Korea" width="100%" />
 
 ![Indiana University Bloomington](https://img.shields.io/badge/Indiana_University_Bloomington-990000?style=flat-square&logo=academia&logoColor=white)
 ![South Korea](https://img.shields.io/badge/Seoul%2C_South_Korea-111827?style=flat-square&logo=googlemaps&logoColor=7CCA71)
@@ -23,9 +16,7 @@
 
 </div>
 
----
-
-## About
+## <a name="about"></a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/headings/about-dark.png"><img src="assets/readme/headings/about-light.png" alt="About" width="65" height="30"></picture>
 
 I'm a software engineer and photographer based in Seoul, South Korea. I build thoughtful full-stack products with an eye for detail, composition, and the human experience behind the interface.
 
@@ -38,44 +29,36 @@ I like owning the full path from product idea to reliable implementation: defini
 - AI/ML learning and applied product work
 - Open-source contributions with clear real-world value
 
----
+## <a name="tech-stack"></a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/headings/tech-stack-dark.png"><img src="assets/readme/headings/tech-stack-light.png" alt="Tech Stack" width="120" height="30"></picture>
 
-## Tech Stack
+<table>
+  <tr>
+    <td width="50%">
+      <strong>Languages</strong><br>
+      <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=java,ts,js,html,css&amp;theme=dark" height="28" alt="Languages"></a>
+    </td>
+    <td width="50%">
+      <strong>Frontend</strong><br>
+      <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,vite&amp;theme=dark" height="28" alt="Frontend"></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <strong>Backend &amp; Databases</strong><br>
+      <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=nodejs,sqlite&amp;theme=dark" height="28" alt="Backend &amp; Databases"></a>
+    </td>
+    <td width="50%">
+      <strong>Cloud, DevOps &amp; Tooling</strong><br>
+      <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=cloudflare,git,github,npm,vscode&amp;theme=dark" height="28" alt="Cloud, DevOps &amp; Tooling"></a>
+    </td>
+  </tr>
+</table>
 
-<div align="center">
+## <a name="ai-coding-activity"></a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/headings/ai-coding-activity-dark.png"><img src="assets/readme/headings/ai-coding-activity-light.png" alt="AI Coding Activity" width="206" height="30"></picture>
 
-### Languages
+<a href="https://tokscale.ai/u/Corados"><img src="https://tokscale.ai/api/badge/Corados/svg?metric=tokens&amp;compact=1&amp;style=flat-square&amp;label=AI%20tokens&amp;color=2f6b37" width="185" alt="AI tokens tracked by Tokscale"></a> · [View breakdown on Tokscale](https://tokscale.ai/u/Corados)
 
-[![Languages](https://skillicons.dev/icons?i=java,ts,js,html,css&theme=dark)](https://skillicons.dev)
-
-### Frontend
-
-[![Frontend](https://skillicons.dev/icons?i=react,nextjs,tailwind,vite&theme=dark)](https://skillicons.dev)
-
-### Backend & Databases
-
-[![Backend](https://skillicons.dev/icons?i=nodejs,sqlite&theme=dark)](https://skillicons.dev)
-
-### Cloud, DevOps & Tooling
-
-[![Tooling](https://skillicons.dev/icons?i=cloudflare,git,github,npm,vscode&theme=dark)](https://skillicons.dev)
-
-</div>
-
----
-
-## AI / ML Expertise
-
-| Domain | Proficiency | Details |
-|:---|:---:|:---|
-| AI-native software engineering | Applied | Uses coding agents to plan, build, and review changes, with clear requirements and verification through tests and hands-on checks. |
-| Prompt-driven prototyping | Applied | Translates visual and behavioral references into structured product specifications and iterative builds. |
-| Generative systems | Building | Prototypes AI fitting workflows and evaluates how clearly generated previews communicate differences between garment sizes. |
-| Machine learning systems | Learning | Building foundations in model behavior, evaluation, data workflows, and responsible product integration. |
-
----
-
-## Featured Projects
+## <a name="featured-projects"></a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/headings/featured-projects-dark.png"><img src="assets/readme/headings/featured-projects-light.png" alt="Featured Projects" width="195" height="30"></picture>
 
 <details open>
 <summary><strong>Tailor · AI virtual fitting and size comparison</strong></summary>
@@ -84,7 +67,7 @@ I like owning the full path from product idea to reliable implementation: defini
 
 Tailor helps people decide which size to order when shopping for clothes online. I'm building an AI fitting experience that uses a shopper's photo, a brand's product image, and garment measurements for each size. The goal is to let shoppers compare how the same garment could look on them in each available size and see the measurement differences alongside the previews.
 
-**[Try the Tailor MVP](https://tailorbeta.vercel.app/)**
+[![Try the Tailor MVP](https://img.shields.io/badge/Try%20the%20Tailor%20MVP-2F6B37?style=flat-square)](https://tailorbeta.vercel.app/)
 
 </details>
 
@@ -106,9 +89,7 @@ A focused Java repository built around the habit of solving one problem at a tim
 
 </details>
 
----
-
-## Experience
+## <a name="experience"></a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/headings/experience-dark.png"><img src="assets/readme/headings/experience-light.png" alt="Experience" width="120" height="30"></picture>
 
 ### Product Engineer · Tailor
 
@@ -125,38 +106,15 @@ Designing and building the shopping prototype and its fit widget, from the produ
 ![Product Engineering](https://img.shields.io/badge/Product_Engineering-28603E?style=flat-square)
 ![Virtual Fitting](https://img.shields.io/badge/Virtual_Fitting-2F6B37?style=flat-square)
 
----
+## <a name="github-analytics"></a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/headings/github-analytics-dark.png"><img src="assets/readme/headings/github-analytics-light.png" alt="GitHub Analytics" width="184" height="30"></picture>
 
-## Achievements
+<p align="center">
+  <a href="https://github.com/Corados"><img src="https://github-stats-extended.vercel.app/api?username=Corados&amp;show_icons=true&amp;hide_border=true&amp;bg_color=0D1117&amp;title_color=7CCA71&amp;icon_color=53AD52&amp;text_color=C9D1D9&amp;ring_color=2F6B37" width="232" alt="Jay&#x27;s GitHub stats"></a>
+  <a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com/?user=Corados&amp;theme=transparent&amp;hide_border=true&amp;background=0D1117&amp;ring=2F6B37&amp;fire=397C47&amp;currStreakLabel=7CCA71&amp;sideLabels=C9D1D9&amp;dates=8B949E&amp;currStreakNum=FFFFFF&amp;sideNums=FFFFFF&amp;v=20260819" width="232" alt="GitHub Streak"></a>
+  <a href="https://github.com/Corados?tab=repositories"><img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Corados&amp;layout=compact&amp;hide_border=true&amp;bg_color=0D1117&amp;title_color=7CCA71&amp;text_color=C9D1D9" width="232" alt="Top Languages"></a>
+</p>
 
-<div align="center">
-
-| Recognition | Details |
-|:---|:---|
-| **End-to-end product ownership** | Turned the problem of online size selection into an interactive Tailor shopping prototype. |
-| **Systems-driven design** | Builds reusable interface and data components that can evolve with the product. |
-| **Consistent technical practice** | Maintains a dedicated public Java repository for deliberate algorithm work. |
-| **Engineering through observation** | Applies a photographer's eye for composition and detail to product interfaces and interaction systems. |
-
-</div>
-
----
-
-## GitHub Analytics
-
-<div align="center">
-
-[![Jay's GitHub stats](https://github-stats-extended.vercel.app/api?username=Corados&show_icons=true&hide_border=true&bg_color=0D1117&title_color=7CCA71&icon_color=53AD52&text_color=C9D1D9&ring_color=2F6B37)](https://github.com/Corados)
-
-[![GitHub Streak](https://streak-stats.demolab.com/?user=Corados&theme=transparent&hide_border=true&background=0D1117&ring=2F6B37&fire=397C47&currStreakLabel=7CCA71&sideLabels=C9D1D9&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF&v=20260819)](https://git.io/streak-stats)
-
-[![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=Corados&layout=compact&hide_border=true&bg_color=0D1117&title_color=7CCA71&text_color=C9D1D9)](https://github.com/Corados?tab=repositories)
-
-</div>
-
----
-
-## GitHub Trophies
+## <a name="github-trophies"></a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/headings/github-trophies-dark.png"><img src="assets/readme/headings/github-trophies-light.png" alt="GitHub Trophies" width="174" height="30"></picture>
 
 <div align="center">
 
@@ -164,9 +122,7 @@ Designing and building the shopping prototype and its fit widget, from the produ
 
 </div>
 
----
-
-## Contribution Activity
+## <a name="contribution-activity"></a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/headings/contribution-activity-dark.png"><img src="assets/readme/headings/contribution-activity-light.png" alt="Contribution Activity" width="239" height="30"></picture>
 
 <div align="center">
 
@@ -174,9 +130,7 @@ Designing and building the shopping prototype and its fit widget, from the produ
 
 </div>
 
----
-
-## Contribution Snake
+## <a name="contribution-snake"></a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/headings/contribution-snake-dark.png"><img src="assets/readme/headings/contribution-snake-light.png" alt="Contribution Snake" width="206" height="30"></picture>
 
 <div align="center">
 
@@ -186,13 +140,7 @@ Designing and building the shopping prototype and its fit widget, from the produ
 
 </div>
 
----
-
-## AI Coding Activity
-
-[![Tokscale AI coding activity](https://tokscale.ai/api/embed/Corados/svg?template=classic&theme=dark&color=blue&graph=1)](https://tokscale.ai/u/Corados)
-
-## Current Focus
+## <a name="current-focus"></a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/headings/current-focus-dark.png"><img src="assets/readme/headings/current-focus-light.png" alt="Current Focus" width="152" height="30"></picture>
 
 ```yaml
 learning:
@@ -213,9 +161,7 @@ open_to:
   - Meaningful open-source work
 ```
 
----
-
-## Connect
+## <a name="connect"></a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/headings/connect-dark.png"><img src="assets/readme/headings/connect-light.png" alt="Connect" width="87" height="30"></picture>
 
 <div align="center">
 
