@@ -1,11 +1,13 @@
 <div align="center">
 
+**English** · [한국어](./README.ko.md)
+
 <img src="assets/readme/jay-lee-seoul-hero-green.jpg" alt="Jay Lee — Software Engineer, AI Native, Photographer — Seoul, South Korea" width="100%" />
 
 <a href="https://git.io/typing-svg">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=VT323&amp;weight=400&amp;size=27&amp;duration=3200&amp;pause=900&amp;color=7CCA71&amp;center=true&amp;vCenter=true&amp;width=760&amp;lines=Building+thoughtful+software+with+lasting+value;Engineering+full-stack+products+from+idea+to+edge;Turning+travel+memories+into+digital+experiences" />
-    <img src="https://readme-typing-svg.demolab.com?font=VT323&amp;weight=400&amp;size=27&amp;duration=3200&amp;pause=900&amp;color=2F6B37&amp;center=true&amp;vCenter=true&amp;width=760&amp;lines=Building+thoughtful+software+with+lasting+value;Engineering+full-stack+products+from+idea+to+edge;Turning+travel+memories+into+digital+experiences" alt="Building thoughtful software with lasting value" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=VT323&amp;weight=400&amp;size=27&amp;duration=3200&amp;pause=900&amp;color=7CCA71&amp;center=true&amp;vCenter=true&amp;width=760&amp;lines=Building+thoughtful+software+with+lasting+value;Engineering+full-stack+products+from+idea+to+edge;Building+Tailor+for+online+apparel+shopping" />
+    <img src="https://readme-typing-svg.demolab.com?font=VT323&amp;weight=400&amp;size=27&amp;duration=3200&amp;pause=900&amp;color=2F6B37&amp;center=true&amp;vCenter=true&amp;width=760&amp;lines=Building+thoughtful+software+with+lasting+value;Engineering+full-stack+products+from+idea+to+edge;Building+Tailor+for+online+apparel+shopping" alt="Building thoughtful software with lasting value" />
   </picture>
 </a>
 
@@ -70,7 +72,7 @@ I like owning the full path from product idea to reliable implementation: defini
 |:---|:---:|:---|
 | AI-assisted software delivery | Applied | Uses AI tooling to accelerate research, prototyping, implementation, and review while keeping decisions grounded in product requirements. |
 | Prompt-driven prototyping | Applied | Translates visual and behavioral references into structured product specifications and iterative builds. |
-| Generative systems | Building | Develops deterministic layout-generation and recommendation logic for rich, user-authored content. |
+| Generative systems | Building | Prototypes AI fitting workflows and evaluates how clearly generated previews communicate differences between garment sizes. |
 | Machine learning systems | Learning | Building foundations in model behavior, evaluation, data workflows, and responsible product integration. |
 
 ---
@@ -78,22 +80,11 @@ I like owning the full path from product idea to reliable implementation: defini
 ## Featured Projects
 
 <details open>
-<summary><strong>Girok - A private digital library for travel memories</strong></summary>
+<summary><strong>Tailor · AI virtual fitting and size comparison</strong></summary>
 
 <br>
 
-Girok turns personal travel photographs into tactile digital albums arranged inside an atmospheric bookshelf. It brings editorial layout systems, responsive interaction design, edge-native storage, and ownership-aware access controls into one end-to-end product.
-
-| Dimension | Engineering Detail |
-|:---|:---|
-| **Stack** | React 19, TypeScript, Tailwind CSS, Vite, Vinext, Drizzle ORM, Cloudflare Workers, D1, and R2 |
-| **Scale** | Image ingestion, album composition, decoration tools, and responsive two-page readers |
-| **Performance** | Client-side image normalization, R2 object storage, server rendering, and edge deployment |
-| **Security** | HMAC-derived admin sessions, server-side authorization, and validated layout payloads |
-| **Impact** | Preserves travel memories as coherent, revisitable stories rather than an unstructured camera roll |
-| **Repository** | Private product build - public release in preparation |
-
-The album engine shares a modular editorial grid across every page, generates non-overlapping layouts, scores them against photo aspect ratios, and keeps prior albums compatible as the product evolves.
+Tailor helps people decide which size to order when shopping for clothes online. I'm building an AI fitting experience that uses a shopper's photo, a brand's product image, and garment measurements for each size. The goal is to let shoppers compare how the same garment could look on them in each available size and see the measurement differences alongside the previews.
 
 </details>
 
@@ -119,23 +110,20 @@ A focused Java repository built around the habit of solving one problem at a tim
 
 ## Experience
 
-### Independent Product Engineer · Girok
+### Product Engineer · Tailor
 
 `2026 - Present`
 
-Designing and engineering a full-stack memory-preservation product from concept through deployment, with responsibility spanning visual systems, interaction design, application architecture, data storage, security, and quality assurance.
+Designing and building the shopping prototype and its fit widget, from the product page through size comparison.
 
-- Built a responsive album editor and two-page reader with generated editorial layouts.
-- Designed an edge-native persistence layer across Cloudflare Workers, D1, and R2.
-- Implemented owner-aware access controls and administrator session security.
-- Developed asset pipelines for photography formats, metadata, framing, and web delivery.
-- Maintained automated coverage for storage, authorization, layouts, editing, and rendered behavior.
+- Structuring the product catalog around measurements for each garment and size.
+- Designing the interface that pairs garment measurements with visual fit previews.
+- Preparing the prototype to test whether side-by-side comparisons help shoppers choose a size with more confidence.
 
-![React](https://img.shields.io/badge/React-111827?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-111827?style=flat-square&logo=nextdotjs&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-111827?style=flat-square&logo=typescript&logoColor=3178C6)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-111827?style=flat-square&logo=cloudflare&logoColor=F38020)
 ![Product Engineering](https://img.shields.io/badge/Product_Engineering-28603E?style=flat-square)
-![Test Automation](https://img.shields.io/badge/Test_Automation-2F6B37?style=flat-square)
+![Virtual Fitting](https://img.shields.io/badge/Virtual_Fitting-2F6B37?style=flat-square)
 
 ---
 
@@ -145,8 +133,8 @@ Designing and engineering a full-stack memory-preservation product from concept 
 
 | Recognition | Details |
 |:---|:---|
-| **End-to-end product ownership** | Took Girok from a visual concept to a tested, deployable full-stack product. |
-| **Systems-driven design** | Built reusable layout, decoration, image, storage, and authorization systems instead of one-off screens. |
+| **End-to-end product ownership** | Turned the problem of online size selection into an interactive Tailor shopping prototype. |
+| **Systems-driven design** | Builds reusable interface and data components that can evolve with the product. |
 | **Consistent technical practice** | Maintains a dedicated public Java repository for deliberate algorithm work. |
 | **Engineering through observation** | Applies a photographer's eye for composition and detail to product interfaces and interaction systems. |
 
@@ -238,8 +226,7 @@ learning:
   - Advanced full-stack product architecture
 
 building:
-  - Girok, a private digital library for travel memories
-  - Generative editorial layouts for personal photography
+  - Tailor, an AI fitting and size comparison product for online apparel shopping
 
 exploring:
   - Human-centered AI experiences
