@@ -16,7 +16,7 @@
 
 </div>
 
-## <a name="about"></a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/headings/about-dark.png"><img src="assets/readme/headings/about-light.png" alt="About" width="65" height="30"></picture>
+## <a name="about"></a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/headings/about-dark.png"><img src="assets/readme/headings/about-light.png" alt="About" width="87"></picture>
 
 I'm a software engineer and photographer based in Seoul, South Korea. I build thoughtful full-stack products with an eye for detail, composition, and the human experience behind the interface.
 
@@ -29,36 +29,36 @@ I like owning the full path from product idea to reliable implementation: defini
 - AI/ML learning and applied product work
 - Open-source contributions with clear real-world value
 
-## <a name="tech-stack"></a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/headings/tech-stack-dark.png"><img src="assets/readme/headings/tech-stack-light.png" alt="Tech Stack" width="120" height="30"></picture>
+## <a name="tech-stack"></a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/headings/tech-stack-dark.png"><img src="assets/readme/headings/tech-stack-light.png" alt="Tech Stack" width="160"></picture>
 
 <table>
   <tr>
     <td width="50%">
       <strong>Languages</strong><br>
-      <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=java,ts,js,html,css&amp;theme=dark" height="28" alt="Languages"></a>
+      <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=java,ts,js,html,css&amp;theme=dark" height="36" alt="Languages"></a>
     </td>
     <td width="50%">
       <strong>Frontend</strong><br>
-      <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,vite&amp;theme=dark" height="28" alt="Frontend"></a>
+      <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,vite&amp;theme=dark" height="36" alt="Frontend"></a>
     </td>
   </tr>
   <tr>
     <td width="50%">
       <strong>Backend &amp; Databases</strong><br>
-      <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=nodejs,sqlite&amp;theme=dark" height="28" alt="Backend &amp; Databases"></a>
+      <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=nodejs,sqlite&amp;theme=dark" height="36" alt="Backend &amp; Databases"></a>
     </td>
     <td width="50%">
       <strong>Cloud, DevOps &amp; Tooling</strong><br>
-      <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=cloudflare,git,github,npm,vscode&amp;theme=dark" height="28" alt="Cloud, DevOps &amp; Tooling"></a>
+      <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=cloudflare,git,github,npm,vscode&amp;theme=dark" height="36" alt="Cloud, DevOps &amp; Tooling"></a>
     </td>
   </tr>
 </table>
 
-## <a name="ai-coding-activity"></a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/headings/ai-coding-activity-dark.png"><img src="assets/readme/headings/ai-coding-activity-light.png" alt="AI Coding Activity" width="206" height="30"></picture>
+## <a name="ai-coding-activity"></a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/headings/ai-coding-activity-dark.png"><img src="assets/readme/headings/ai-coding-activity-light.png" alt="AI Coding Activity" width="275"></picture>
 
-<a href="https://tokscale.ai/u/Corados"><img src="https://tokscale.ai/api/badge/Corados/svg?metric=tokens&amp;compact=1&amp;style=flat-square&amp;label=AI%20tokens&amp;color=2f6b37" width="185" alt="AI tokens tracked by Tokscale"></a> · [View breakdown on Tokscale](https://tokscale.ai/u/Corados)
+[![Tokscale AI coding activity](https://tokscale.ai/api/embed/Corados/svg?template=classic&theme=dark&color=blue&graph=1)](https://tokscale.ai/u/Corados)
 
-## <a name="featured-projects"></a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/headings/featured-projects-dark.png"><img src="assets/readme/headings/featured-projects-light.png" alt="Featured Projects" width="195" height="30"></picture>
+## <a name="featured-projects"></a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/headings/featured-projects-dark.png"><img src="assets/readme/headings/featured-projects-light.png" alt="Featured Projects" width="260"></picture>
 
 <details open>
 <summary><strong>Tailor · AI virtual fitting and size comparison</strong></summary>
@@ -67,7 +67,7 @@ I like owning the full path from product idea to reliable implementation: defini
 
 Tailor helps people decide which size to order when shopping for clothes online. I'm building an AI fitting experience that uses a shopper's photo, a brand's product image, and garment measurements for each size. The goal is to let shoppers compare how the same garment could look on them in each available size and see the measurement differences alongside the previews.
 
-[![Try the Tailor MVP](https://img.shields.io/badge/Try%20the%20Tailor%20MVP-2F6B37?style=flat-square)](https://tailorbeta.vercel.app/)
+**[Try the Tailor MVP](https://tailorbeta.vercel.app/)**
 
 </details>
 
@@ -89,7 +89,7 @@ A focused Java repository built around the habit of solving one problem at a tim
 
 </details>
 
-## <a name="experience"></a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/headings/experience-dark.png"><img src="assets/readme/headings/experience-light.png" alt="Experience" width="120" height="30"></picture>
+## <a name="experience"></a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/headings/experience-dark.png"><img src="assets/readme/headings/experience-light.png" alt="Experience" width="160"></picture>
 
 ### Product Engineer · Tailor
 
@@ -106,15 +106,15 @@ Designing and building the shopping prototype and its fit widget, from the produ
 ![Product Engineering](https://img.shields.io/badge/Product_Engineering-28603E?style=flat-square)
 ![Virtual Fitting](https://img.shields.io/badge/Virtual_Fitting-2F6B37?style=flat-square)
 
-## <a name="github-analytics"></a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/headings/github-analytics-dark.png"><img src="assets/readme/headings/github-analytics-light.png" alt="GitHub Analytics" width="184" height="30"></picture>
+## <a name="github-analytics"></a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/headings/github-analytics-dark.png"><img src="assets/readme/headings/github-analytics-light.png" alt="GitHub Analytics" width="245"></picture>
 
 <p align="center">
-  <a href="https://github.com/Corados"><img src="https://github-stats-extended.vercel.app/api?username=Corados&amp;show_icons=true&amp;hide_border=true&amp;bg_color=0D1117&amp;title_color=7CCA71&amp;icon_color=53AD52&amp;text_color=C9D1D9&amp;ring_color=2F6B37" width="232" alt="Jay&#x27;s GitHub stats"></a>
-  <a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com/?user=Corados&amp;theme=transparent&amp;hide_border=true&amp;background=0D1117&amp;ring=2F6B37&amp;fire=397C47&amp;currStreakLabel=7CCA71&amp;sideLabels=C9D1D9&amp;dates=8B949E&amp;currStreakNum=FFFFFF&amp;sideNums=FFFFFF&amp;v=20260819" width="232" alt="GitHub Streak"></a>
-  <a href="https://github.com/Corados?tab=repositories"><img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Corados&amp;layout=compact&amp;hide_border=true&amp;bg_color=0D1117&amp;title_color=7CCA71&amp;text_color=C9D1D9" width="232" alt="Top Languages"></a>
+  <a href="https://github.com/Corados"><img src="https://github-stats-extended.vercel.app/api?username=Corados&amp;show_icons=true&amp;hide_border=true&amp;bg_color=0D1117&amp;title_color=7CCA71&amp;icon_color=53AD52&amp;text_color=C9D1D9&amp;ring_color=2F6B37" width="350" alt="Jay&#x27;s GitHub stats"></a>
+  <a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com/?user=Corados&amp;theme=transparent&amp;hide_border=true&amp;background=0D1117&amp;ring=2F6B37&amp;fire=397C47&amp;currStreakLabel=7CCA71&amp;sideLabels=C9D1D9&amp;dates=8B949E&amp;currStreakNum=FFFFFF&amp;sideNums=FFFFFF&amp;v=20260819" width="350" alt="GitHub Streak"></a>
+  <a href="https://github.com/Corados?tab=repositories"><img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Corados&amp;layout=compact&amp;hide_border=true&amp;bg_color=0D1117&amp;title_color=7CCA71&amp;text_color=C9D1D9" width="320" alt="Top Languages"></a>
 </p>
 
-## <a name="github-trophies"></a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/headings/github-trophies-dark.png"><img src="assets/readme/headings/github-trophies-light.png" alt="GitHub Trophies" width="174" height="30"></picture>
+## <a name="github-trophies"></a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/headings/github-trophies-dark.png"><img src="assets/readme/headings/github-trophies-light.png" alt="GitHub Trophies" width="232"></picture>
 
 <div align="center">
 
@@ -122,7 +122,7 @@ Designing and building the shopping prototype and its fit widget, from the produ
 
 </div>
 
-## <a name="contribution-activity"></a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/headings/contribution-activity-dark.png"><img src="assets/readme/headings/contribution-activity-light.png" alt="Contribution Activity" width="239" height="30"></picture>
+## <a name="contribution-activity"></a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/headings/contribution-activity-dark.png"><img src="assets/readme/headings/contribution-activity-light.png" alt="Contribution Activity" width="319"></picture>
 
 <div align="center">
 
@@ -130,7 +130,7 @@ Designing and building the shopping prototype and its fit widget, from the produ
 
 </div>
 
-## <a name="contribution-snake"></a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/headings/contribution-snake-dark.png"><img src="assets/readme/headings/contribution-snake-light.png" alt="Contribution Snake" width="206" height="30"></picture>
+## <a name="contribution-snake"></a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/headings/contribution-snake-dark.png"><img src="assets/readme/headings/contribution-snake-light.png" alt="Contribution Snake" width="275"></picture>
 
 <div align="center">
 
@@ -140,7 +140,7 @@ Designing and building the shopping prototype and its fit widget, from the produ
 
 </div>
 
-## <a name="current-focus"></a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/headings/current-focus-dark.png"><img src="assets/readme/headings/current-focus-light.png" alt="Current Focus" width="152" height="30"></picture>
+## <a name="current-focus"></a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/headings/current-focus-dark.png"><img src="assets/readme/headings/current-focus-light.png" alt="Current Focus" width="203"></picture>
 
 ```yaml
 learning:
@@ -161,7 +161,7 @@ open_to:
   - Meaningful open-source work
 ```
 
-## <a name="connect"></a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/headings/connect-dark.png"><img src="assets/readme/headings/connect-light.png" alt="Connect" width="87" height="30"></picture>
+## <a name="connect"></a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/headings/connect-dark.png"><img src="assets/readme/headings/connect-light.png" alt="Connect" width="116"></picture>
 
 <div align="center">
 
