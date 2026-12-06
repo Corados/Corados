@@ -13,7 +13,7 @@
 ![South Korea](https://img.shields.io/badge/Seoul%2C_South_Korea-111827?style=flat-square&logo=googlemaps&logoColor=7CCA71)
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Photography-2F6B37?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/sj_record_/?igsh=MWVlMDhkdXVuazYwZg%3D%3D&utm_source=qr)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-28603E?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/seungjae-lee-727857295/)
+[![LinkedIn profile](https://img.shields.io/badge/LinkedIn-Profile-28603E?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/seungjae-lee-727857295/)
 [![Email](https://img.shields.io/badge/Email-Let's_Talk-28603E?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sjlkee0305@sjaylee.dev)
 [![GitHub](https://img.shields.io/badge/GitHub-Corados-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Corados)
 
@@ -244,7 +244,7 @@ open_to:
 <div align="center">
 
 [![Gmail](https://img.shields.io/badge/Email-sjlkee0305%40sjaylee.dev-2F6B37?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sjlkee0305@sjaylee.dev)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-28603E?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/seungjae-lee-727857295/)
+[![LinkedIn profile](https://img.shields.io/badge/LinkedIn-Profile-28603E?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/seungjae-lee-727857295/)
 [![GitHub](https://img.shields.io/badge/GitHub-Corados-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Corados)
 [![Portfolio](https://img.shields.io/badge/Portfolio-sj__record__-28603E?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/sj_record_/?igsh=MWVlMDhkdXVuazYwZg%3D%3D&utm_source=qr)
 
