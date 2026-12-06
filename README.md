@@ -206,7 +206,7 @@ Verified certification links have not been published. Credentials will be added 
 
 <div align="center">
 
-[![Contribution Snake](https://raw.githubusercontent.com/Corados/Corados/output/github-contribution-grid-snake-dark.svg?v=3)](https://raw.githubusercontent.com/Corados/Corados/output/github-contribution-grid-snake-dark.svg?v=3)
+[![Contribution Snake](https://raw.githubusercontent.com/Corados/Corados/refs/heads/output/github-contribution-grid-snake-dark.svg)](https://raw.githubusercontent.com/Corados/Corados/refs/heads/output/github-contribution-grid-snake-dark.svg)
 
 <sub>Click the animation to replay. It refreshes daily from the public contribution graph.</sub>
 
