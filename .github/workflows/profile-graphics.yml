@@ -22,7 +22,7 @@ jobs:
           github_user_name: ${{ github.repository_owner }}
           outputs: 'dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=#7CCA71&color_dots=#161b22,#B9333D,#D23F49,#EC5158,#FF6965'
 
-      - name: Draw red pixel apples on contribution days
+      - name: Draw pixel apples and snake eyes
         run: |
           python3 - <<'PY'
           from pathlib import Path
@@ -57,6 +57,19 @@ jobs:
                       'x': cell.attrib['x'],
                       'y': cell.attrib['y'],
                   }))
+
+          head = root.find(f"./{svg}rect[@class='s s0']")
+          if head is None:
+              raise SystemExit('The generated snake head is missing.')
+          position = list(root).index(head)
+          face = ElementTree.Element(svg + 'g', {'class': head.attrib.pop('class')})
+          root.remove(head)
+          root.insert(position, face)
+          face.append(head)
+          ElementTree.SubElement(face, svg + 'path', {
+              'd': 'M4 5h2.5v3H4z M9.5 5H12v3H9.5z',
+              'fill': '#14281a',
+          })
 
           ElementTree.ElementTree(root).write(path, encoding='utf-8')
           PY

@@ -84,6 +84,8 @@ I like owning the full path from product idea to reliable implementation: defini
 
 Tailor helps people decide which size to order when shopping for clothes online. I'm building an AI fitting experience that uses a shopper's photo, a brand's product image, and garment measurements for each size. The goal is to let shoppers compare how the same garment could look on them in each available size and see the measurement differences alongside the previews.
 
+**[Try the Tailor MVP](https://tailorbeta.vercel.app/)**
+
 </details>
 
 <details>
@@ -204,9 +206,9 @@ Verified certification links have not been published. Credentials will be added 
 
 <div align="center">
 
-[![Contribution Snake](https://raw.githubusercontent.com/Corados/Corados/output/github-contribution-grid-snake-dark.svg?v=2)](https://github.com/Corados)
+[![Contribution Snake](https://raw.githubusercontent.com/Corados/Corados/output/github-contribution-grid-snake-dark.svg?v=3)](https://raw.githubusercontent.com/Corados/Corados/output/github-contribution-grid-snake-dark.svg?v=3)
 
-<sub>The animation refreshes daily from the public contribution graph.</sub>
+<sub>Click the animation to replay. It refreshes daily from the public contribution graph.</sub>
 
 </div>
 
