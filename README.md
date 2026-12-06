@@ -4,8 +4,8 @@
 
 <a href="https://git.io/typing-svg">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=VT323&amp;weight=400&amp;size=27&amp;duration=3200&amp;pause=900&amp;color=7CCA71&amp;center=true&amp;vCenter=true&amp;width=760&amp;lines=Building+thoughtful+software+with+lasting+value;Engineering+full-stack+products+from+idea+to+edge;Building+Tailor+for+online+apparel+shopping" />
-    <img src="https://readme-typing-svg.demolab.com?font=VT323&amp;weight=400&amp;size=27&amp;duration=3200&amp;pause=900&amp;color=2F6B37&amp;center=true&amp;vCenter=true&amp;width=760&amp;lines=Building+thoughtful+software+with+lasting+value;Engineering+full-stack+products+from+idea+to+edge;Building+Tailor+for+online+apparel+shopping" alt="Building thoughtful software with lasting value" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=VT323&amp;weight=400&amp;size=27&amp;duration=3200&amp;pause=900&amp;color=7CCA71&amp;center=true&amp;vCenter=true&amp;width=760&amp;lines=Building+AI-native+software;Tailor+%C2%B7+Virtual+fitting+and+size+comparison;Jeonsa+%C2%B7+On-device+transcription+for+macOS" />
+    <img src="https://readme-typing-svg.demolab.com?font=VT323&amp;weight=400&amp;size=27&amp;duration=3200&amp;pause=900&amp;color=2F6B37&amp;center=true&amp;vCenter=true&amp;width=760&amp;lines=Building+AI-native+software;Tailor+%C2%B7+Virtual+fitting+and+size+comparison;Jeonsa+%C2%B7+On-device+transcription+for+macOS" alt="Building AI-native software, including Tailor and Jeonsa" />
   </picture>
 </a>
 
@@ -27,51 +27,11 @@
 
 ## About
 
-Programmer and photographer based in Seoul, South Korea. I build thoughtful full-stack products with an eye for detail, composition, and the human experience behind the interface.
+I'm a software engineer and photographer based in Seoul. I'm building Tailor, an AI virtual fitting MVP, and Jeonsa, an on-device transcription tool for macOS.
 
-I like owning the full path from product idea to reliable implementation: defining the interaction model, building reusable systems, designing secure data flows, testing behavior, and preparing applications for deployment at the edge.
+I work from the first product sketch through implementation and testing. Photography informs how I frame information on screen and what I look for when reviewing an interface.
 
-### Open to
-
-- Software engineering and product engineering collaborations
-- Full-stack projects with meaningful user experiences
-- AI/ML learning and applied product work
-- Open-source contributions with clear real-world value
-
----
-
-## Tech Stack
-
-<div align="center">
-
-### Languages
-
-[![Languages](https://skillicons.dev/icons?i=java,ts,js,html,css&theme=dark)](https://skillicons.dev)
-
-### Frontend
-
-[![Frontend](https://skillicons.dev/icons?i=react,nextjs,tailwind,vite&theme=dark)](https://skillicons.dev)
-
-### Backend & Databases
-
-[![Backend](https://skillicons.dev/icons?i=nodejs,sqlite&theme=dark)](https://skillicons.dev)
-
-### Cloud, DevOps & Tooling
-
-[![Tooling](https://skillicons.dev/icons?i=cloudflare,git,github,npm,vscode&theme=dark)](https://skillicons.dev)
-
-</div>
-
----
-
-## AI / ML Expertise
-
-| Domain | Proficiency | Details |
-|:---|:---:|:---|
-| AI-assisted software delivery | Applied | Uses AI tooling to accelerate research, prototyping, implementation, and review while keeping decisions grounded in product requirements. |
-| Prompt-driven prototyping | Applied | Translates visual and behavioral references into structured product specifications and iterative builds. |
-| Generative systems | Building | Prototypes AI fitting workflows and evaluates how clearly generated previews communicate differences between garment sizes. |
-| Machine learning systems | Learning | Building foundations in model behavior, evaluation, data workflows, and responsible product integration. |
+I'm open to software and product engineering collaborations, applied AI projects, and open-source work.
 
 ---
 
@@ -82,29 +42,24 @@ I like owning the full path from product idea to reliable implementation: defini
 
 <br>
 
-Tailor helps people decide which size to order when shopping for clothes online. I'm building an AI fitting experience that uses a shopper's photo, a brand's product image, and garment measurements for each size. The goal is to let shoppers compare how the same garment could look on them in each available size and see the measurement differences alongside the previews.
+Tailor helps online shoppers decide which size to order. I'm building a fitting experience that combines a shopper's photo, a brand's product image, and garment measurements for each available size. Shoppers can compare how the same item might look on them in each size alongside the measurement differences.
 
 **[Try the Tailor MVP](https://tailorbeta.vercel.app/)**
 
 </details>
 
-<details>
-<summary><strong>LeetCode - Deliberate algorithm practice</strong></summary>
+<details open>
+<summary><strong>Jeonsa · On-device transcription for macOS</strong></summary>
 
 <br>
 
-A focused Java repository built around the habit of solving one problem at a time and retaining the reasoning behind each solution.
+Jeonsa uses Apple's on-device SpeechAnalyzer to transcribe microphone and call audio. It saves timestamped Markdown files you can search and share with the assistant of your choice.
 
-| Dimension | Engineering Detail |
-|:---|:---|
-| **Stack** | Java, data structures, algorithms, and complexity analysis |
-| **Scale** | Ongoing problem-solving practice organized in a dedicated repository |
-| **Performance** | Emphasis on time-space tradeoffs and clear algorithm selection |
-| **Security** | No runtime secrets or production data |
-| **Impact** | Strengthens implementation fluency and disciplined technical reasoning |
-| **Repository** | [github.com/Corados/LeetCode](https://github.com/Corados/LeetCode) |
+**[View the Jeonsa source](https://github.com/Corados/jeonsa)**
 
 </details>
+
+I also keep a public [Java algorithms practice repository](https://github.com/Corados/LeetCode).
 
 ---
 
@@ -114,11 +69,11 @@ A focused Java repository built around the habit of solving one problem at a tim
 
 `2026 - Present`
 
-Designing and building the shopping prototype and its fit widget, from the product page through size comparison.
+Building the shopping MVP and virtual fitting widget, from the product page through size comparison.
 
-- Structuring the product catalog around measurements for each garment and size.
-- Designing the interface that pairs garment measurements with visual fit previews.
-- Preparing the prototype to test whether side-by-side comparisons help shoppers choose a size with more confidence.
+- Model garment measurements for each available size in the product catalog.
+- Build the interaction that pairs generated fitting previews with measurements.
+- Prepare a user test to see whether side-by-side comparisons give shoppers more confidence in their size choice.
 
 ![Next.js](https://img.shields.io/badge/Next.js-111827?style=flat-square&logo=nextdotjs&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-111827?style=flat-square&logo=typescript&logoColor=3178C6)
@@ -127,42 +82,32 @@ Designing and building the shopping prototype and its fit widget, from the produ
 
 ---
 
-## Achievements
+## Engineering Practice
 
-<div align="center">
-
-| Recognition | Details |
-|:---|:---|
-| **End-to-end product ownership** | Turned the problem of online size selection into an interactive Tailor shopping prototype. |
-| **Systems-driven design** | Builds reusable interface and data components that can evolve with the product. |
-| **Consistent technical practice** | Maintains a dedicated public Java repository for deliberate algorithm work. |
-| **Engineering through observation** | Applies a photographer's eye for composition and detail to product interfaces and interaction systems. |
-
-</div>
+- **AI-native software engineering.** I use coding agents for planning, implementation, and review. I define what the software should do and verify the results with tests and hands-on checks.
+- **AI product engineering.** I design how people use model outputs. In Tailor, I pair generated fitting previews with garment measurements so shoppers can use both to choose a size.
 
 ---
 
-## Certifications
-
-Verified certification links have not been published. Credentials will be added here only when they can be linked to an issuing provider.
-
-| Provider | Public Status |
-|:---:|:---:|
-| ![AWS](https://img.shields.io/badge/AWS-Not_Publicly_Listed-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white) | Not publicly listed |
-| ![Oracle](https://img.shields.io/badge/Oracle-Not_Publicly_Listed-F80000?style=flat-square&logo=oracle&logoColor=white) | Not publicly listed |
-| ![NPTEL](https://img.shields.io/badge/NPTEL-Not_Publicly_Listed-28603E?style=flat-square) | Not publicly listed |
-| ![Cisco](https://img.shields.io/badge/Cisco-Not_Publicly_Listed-1BA0D7?style=flat-square&logo=cisco&logoColor=white) | Not publicly listed |
-
----
-
-## Coding Profiles
+## Tech Stack
 
 <div align="center">
 
-[![LeetCode Practice](https://img.shields.io/badge/LeetCode-Practice_Repository-FFA116?style=for-the-badge&logo=leetcode&logoColor=111827)](https://github.com/Corados/LeetCode)
-![GeeksforGeeks](https://img.shields.io/badge/GeeksforGeeks-Not_Publicly_Linked-111827?style=for-the-badge&logo=geeksforgeeks&logoColor=2F8D46)
-![HackerRank](https://img.shields.io/badge/HackerRank-Not_Publicly_Linked-111827?style=for-the-badge&logo=hackerrank&logoColor=00EA64)
-![CodeChef](https://img.shields.io/badge/CodeChef-Not_Publicly_Linked-111827?style=for-the-badge&logo=codechef&logoColor=8B5E3C)
+### Languages
+
+[![Languages](https://skillicons.dev/icons?i=ts,js,swift,java,html,css&theme=dark)](https://skillicons.dev)
+
+### Web
+
+[![Frontend](https://skillicons.dev/icons?i=react,nextjs,tailwind,vite&theme=dark)](https://skillicons.dev)
+
+### Backend & Databases
+
+[![Backend](https://skillicons.dev/icons?i=nodejs,sqlite&theme=dark)](https://skillicons.dev)
+
+### Cloud & Tooling
+
+[![Tooling](https://skillicons.dev/icons?i=cloudflare,git,github,npm,vscode&theme=dark)](https://skillicons.dev)
 
 </div>
 
@@ -218,27 +163,6 @@ Verified certification links have not been published. Credentials will be added 
 
 [![Tokscale AI coding activity](https://tokscale.ai/api/embed/Corados/svg?template=classic&theme=dark&color=blue&graph=1)](https://tokscale.ai/u/Corados)
 
-## Current Focus
-
-```yaml
-learning:
-  - AI and machine-learning foundations
-  - Advanced full-stack product architecture
-
-building:
-  - Tailor, an AI fitting and size comparison product for online apparel shopping
-
-exploring:
-  - Human-centered AI experiences
-  - Edge-native media applications
-  - The space between software, memory, and photography
-
-open_to:
-  - Software and product engineering collaborations
-  - Applied AI/ML learning opportunities
-  - Meaningful open-source work
-```
-
 ---
 
 ## Connect
@@ -255,8 +179,6 @@ open_to:
 ---
 
 <div align="center">
-
-*Build software with clarity. Preserve what matters. Leave every system better than you found it.*
 
 ![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:2F6B37,50:28603E,100:101B13&height=120&section=footer)
 
